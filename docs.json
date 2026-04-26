@@ -3,9 +3,9 @@
   "theme": "mint",
   "name": "Velya Dokumentation",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#09403d",
+    "light": "#F5F5F5",
+    "dark": "#0c1210"
   },
   "navigation": {
     "tabs": [
@@ -30,15 +30,11 @@
       }
     ]
   },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
   "navbar": {
     "links": [
       {
         "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "href": "mailto:info@velya.app"
       }
     ],
     "primary": {
@@ -66,5 +62,9 @@
       "linkedin": "https://linkedin.com/company/mintlify"
     }
   },
-  "favicon": "/images/logo.png"
+  "favicon": "/images/logo.png",
+  "logo": "/images/logo.png",
+  "appearance": {
+    "default": "light"
+  }
 }
